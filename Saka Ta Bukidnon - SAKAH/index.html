@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saka Ta Bukidnon</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Saka Ta Bukidnon</h1>
+    <p class="tagline">Ang kaanyag sa bukidnon: the land above the rest</p>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="mode-toggle">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <img src="img/Banner(2).jpg" alt="Bukidnon Landscape">
+    <div class="banner-text">
+      <h2>Explore the Heart of Mindanao</h2>
+      <p>Discover Bukidnon — where mountains meet the sky, and culture thrives in every trail.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="intro">
+      <h2>Welcome to Saka Ta Bukidnon!</h2>
+      <p>This blog aims to promote the stunning beauty and rich culture of Bukidnon. Join us as we share travel tips, breathtaking destinations, and inspiring stories from the heart of Mindanao.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Saka Ta Bukidnon | Made by SAKAH</p>
+  </footer>
+
+  <button id="backToTop">↑</button>
+
+  <script>
+    // Back to top
+    const backToTop = document.getElementById('backToTop');
+    window.onscroll = () => {
+      backToTop.style.display = window.scrollY > 200 ? 'block' : 'none';
+    };
+    backToTop.onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
+
+    // Dark mode toggle
+    const toggle = document.getElementById('mode-toggle');
+    toggle.onclick = () => document.body.classList.toggle('dark-mode');
+  </script>
+</body>
+</html>
